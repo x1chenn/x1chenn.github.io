@@ -14,4 +14,4 @@ category: research
 - The same interface instantiated on **advanced robotic tasks** — humanoid locomotion and drawer manipulation in Isaac Lab, and a frozen vision–language–action policy — to mimic the sim-to-real gap.
 - Findings: robustness is **channel-specific**; what a mechanism models is what it defends, and claimed channels do not fully predict empirical strengths.
 
-_Under review. Library and project website to be released after the review period._
+_Published at ICLR 2027 (first author)._ [[Paper]](https://arxiv.org/abs/2610.32971) [[Website]](https://robustrl-lib.github.io/) [[Code]](https://github.com/robustrl-lib/robustrllib)

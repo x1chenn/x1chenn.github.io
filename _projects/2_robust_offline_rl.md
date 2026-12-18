@@ -13,4 +13,4 @@ category: research
 - The flow model is **adversarially fine-tuned** against the current policy with an inverse-propensity-weighted relative-value objective in PPO style, under a Lagrangian flow-matching constraint; the generated adverse _H_-step trajectories serve as conservative critic targets for **IQL, CQL or BCQ** backbones.
 - Improves OOD normalized scores on MuJoCo morphology, friction and gravity shifts over standard, robust and generative-model baselines without lowering nominal performance, and transfers to an **EPANET water-distribution-network** control case study.
 
-_Under review._
+_Published at ICLR 2027 (co-first author)._
