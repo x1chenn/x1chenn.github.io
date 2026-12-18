@@ -14,7 +14,6 @@ profile:
     <p>Baltimore, MD, USA</p>
     <div style="display: flex; justify-content: center; gap: 1.6em; margin-top: 0.6em; font-size: 1.3em;">
       <a href="mailto:xchen336@jh.edu" title="Email"><i class="fa-solid fa-envelope"></i></a>
-      <a href="/assets/pdf/XiChen_CV.pdf" title="CV" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-lines"></i></a>
       <a href="https://scholar.google.com/citations?user=0hR-BaAAAAAJ&hl=en" title="Google Scholar" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar"></i></a>
       <a href="https://github.com/x1chenn" title="GitHub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
       <a href="https://www.linkedin.com/in/xi-chen-jhucs" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
@@ -55,13 +54,6 @@ I'm always happy to connect about research or collaborations.
 {% include selected_papers.liquid %}
 
 ## selected research projects
-
-**Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning** &nbsp; <span style="color: var(--global-text-color-light)">· Apr 2026 – Present</span><br>
-_Johns Hopkins University — with Prof. Laixi Shi, Prof. Jianyi Yang and Jiaqi Wen_ · <span style="color: var(--global-text-color-light)">ICLR 2027 (co-first author)</span>
-
-- A non-rectangular, trajectory-level **uncertainty set built from a conditional flow model**, with the flow-matching loss as a tractable discrepancy that implies a Wasserstein bound.
-- Implemented **adversarial fine-tuning of the flow world model** within this set; its adverse multi-step trajectories augment conservative offline value learning on IQL, CQL and BCQ.
-- Best OOD score on six MuJoCo task–dataset settings (**+6.7** normalized points over the strongest baseline), with gains on an EPANET water-network case study.
 
 **Track-Any-Point Foundation Model for Endoscopic Scenes** &nbsp; <span style="color: var(--global-text-color-light)">· Feb 2026 – Present</span><br>
 _ARCADE Lab, Johns Hopkins University — with Dr. Lalithkumar Seenivasan_ · <span style="color: var(--global-text-color-light)">Manuscript in preparation</span>
