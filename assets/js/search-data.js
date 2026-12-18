@@ -389,7 +389,7 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-robustrllib-a-unified-library-and-benchmark-for-robust-reinforcement-learning-algorithms-is-on-arxiv-paper-website-code",
           title: 'Our paper RobustRLlib: A Unified Library and Benchmark for Robust Reinforcement Learning Algorithms...',
           description: "",
-          section: "News",},{id: "news-two-papers-accepted-to-iclr-2027-robustrllib-first-author-and-generative-uncertainty-modeling-for-distributionally-robust-offline-rl-co-first-author-huge-thanks-to-my-advisor-prof-laixi-shi-and-all-my-amazing-collaborators-jiaqi-wen-prof-jianyi-yang-fengqi-hu-zeyu-shen-jiaying-xu-shangding-gu-prof-pan-xu-and-prof-anqi-liu",
+          section: "News",},{id: "news-two-papers-accepted-to-iclr-2027-robustrllib-first-author-and-generative-uncertainty-modeling-for-distributionally-robust-offline-rl-co-first-author-huge-thanks-to-all-my-collaborators",
           title: 'Two papers accepted to ICLR 2027: RobustRLlib (first author) and generative uncertainty modeling...',
           description: "",
           section: "News",},{id: "news-finished-my-m-s-e-in-computer-science-at-johns-hopkins-university-i-will-start-my-ph-d-in-electrical-and-computer-engineering-at-jhu-in-spring-2027-advised-by-prof-laixi-shi",
