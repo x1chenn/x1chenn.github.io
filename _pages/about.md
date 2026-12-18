@@ -20,7 +20,7 @@ profile:
       <a href="https://x.com/x1chenn" title="X" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter"></i></a>
     </div>
 
-selected_papers: true # ICLR 2027 papers are marked selected in _bibliography/papers.bib
+selected_papers: false # rendered manually in the body (above research projects); true would add a second copy at the bottom
 social: false # contact icons sit under the profile photo instead
 
 announcements:
