@@ -3,8 +3,8 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-",
-    title: "",
+    id: "nav-about",
+    title: "about",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
@@ -389,8 +389,8 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-robustrllib-a-unified-library-and-benchmark-for-robust-reinforcement-learning-algorithms-is-on-arxiv-paper-website-code",
           title: 'Our paper RobustRLlib: A Unified Library and Benchmark for Robust Reinforcement Learning Algorithms...',
           description: "",
-          section: "News",},{id: "news-amp-lt-head-two-papers-accepted-to-iclr-2027-robustrllib-first-author-and-generative-uncertainty-modeling-for-distributionally-robust-offline-rl-co-first-author-huge-thanks-to-all-my-collaborators-two-papers-accepted-to-iclr-2027-robustrllib-first-author-and-generative-uncertainty-modeling-for-distributionally-robust-offline-rl-co-first-author-many-thanks-to-all-my-wonderful-collaborators-cda2a30-update-homepage-research-lines-guro-rl-link-cleanup",
-          title: '«««&amp;amp;lt; HEAD Two papers accepted to ICLR 2027: RobustRLlib (first author) and generative...',
+          section: "News",},{id: "news-two-papers-accepted-to-iclr-2027-robustrllib-first-author-and-generative-uncertainty-modeling-for-distributionally-robust-offline-rl-co-first-author-many-thanks-to-all-my-wonderful-collaborators",
+          title: 'Two papers accepted to ICLR 2027: RobustRLlib (first author) and generative uncertainty modeling...',
           description: "",
           section: "News",},{id: "news-finished-my-m-s-e-in-computer-science-at-johns-hopkins-university-i-will-start-my-ph-d-in-electrical-and-computer-engineering-at-jhu-in-spring-2027-advised-by-prof-laixi-shi",
           title: 'Finished my M.S.E. in Computer Science at Johns Hopkins University. I will start...',
