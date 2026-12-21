@@ -20,11 +20,7 @@ profile:
       <a href="https://x.com/x1chenn" title="X" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter"></i></a>
     </div>
 
-<<<<<<< HEAD
 selected_papers: false # rendered manually in the body (above research projects); true would add a second copy at the bottom
-=======
-selected_papers: false # selected papers are rendered manually in the body below
->>>>>>> cda2a30 (Update homepage: research lines, GURO-RL link, cleanup)
 social: false # contact icons sit under the profile photo instead
 
 announcements:
