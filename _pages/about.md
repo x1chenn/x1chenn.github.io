@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Incoming Ph.D. Student in ECE @ <a href='https://www.jhu.edu/'>Johns Hopkins University</a> | Robust RL · Generative Models · Multi-Agent Coordination · Robot Learning
+subtitle: Incoming Ph.D. Student in ECE @ <a href='https://www.jhu.edu/'>Johns Hopkins University</a><br>Robust RL · Generative Models · Multi-Agent Coordination · Robot Learning
 
 profile:
   align: right
@@ -20,7 +20,11 @@ profile:
       <a href="https://x.com/x1chenn" title="X" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter"></i></a>
     </div>
 
+<<<<<<< HEAD
 selected_papers: false # rendered manually in the body (above research projects); true would add a second copy at the bottom
+=======
+selected_papers: false # selected papers are rendered manually in the body below
+>>>>>>> cda2a30 (Update homepage: research lines, GURO-RL link, cleanup)
 social: false # contact icons sit under the profile photo instead
 
 announcements:
@@ -36,10 +40,11 @@ latest_posts:
 
 Hi! I'm **Xi Chen (陈希)**, an incoming **Ph.D. student in Electrical and Computer Engineering** at **Johns Hopkins University** (starting Spring 2027), where I am fortunate to be advised by [Prof. Laixi Shi](https://laixishi.github.io/index.html) in the Uni Group. I received my M.S.E. in Computer Science from Johns Hopkins University and my B.Eng. in Computer Science from **Nankai University**.
 
-My research aims to build agents that make **reliable decisions in real-world tasks**. I work along two lines:
+My research aims to build agents that make **reliable decisions in real-world tasks**. I work along three lines:
 
-1. **Robust Optimization** — Robust reinforcement learning and generative modeling for reliable decision-making under uncertainty and distribution shifts.
-2. **Multi-Agent Coordination and Robot Learning** — Agents that coordinate on behalf of people in everyday tasks, and robot policies that transfer from simulation to the real world.
+1. **Robust Reinforcement Learning** — Robust RL and generative modeling for reliable decision-making under uncertainty and distribution shifts.
+2. **Multi-Agent Coordination** — Agents that coordinate and negotiate on behalf of people in everyday tasks.
+3. **Robot Learning** — Robot policies that transfer from simulation to the real world.
 
 I'm always happy to connect about research or collaborations.
 
